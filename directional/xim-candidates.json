@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "provenance": {
+    "title": "Candidate mappings for the locally supplied Xim's Star Wars Doom KEX WAD",
+    "creator": "Project C mapping metadata. Source artwork authors are listed collectively by the supplied XIMSWD.txt and SWDOOM2.txt",
+    "license": "The supplied notices do not establish permission for each candidate sprite. Use this mapping only with artwork you are authorized to adapt. Keep any result local and retain the source credits",
+    "notes": "Prior local metadata audit identified directional candidates in the selected source edition. Frames and scale are review candidates. Visual authenticity, exact weapon flash placement, and individual sprite provenance await authorized playtesting"
+  },
+  "entries": [
+    {
+      "actor": "STORMFIN.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "SPOSE",
+      "scale": 1.125
+    },
+    {
+      "actor": "STORMFIN.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "SPOSF",
+      "scale": 1.125
+    },
+    {
+      "actor": "OFFCFIN.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "POSSE",
+      "scale": 1.075,
+      "shift_y": -3
+    },
+    {
+      "actor": "OFFCFIN.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "POSSF",
+      "scale": 1.075,
+      "shift_y": -3
+    },
+    {
+      "actor": "OFFCFIN.WAX",
+      "state": 6,
+      "frame": 0,
+      "sprite": "POSSE",
+      "scale": 1.075,
+      "shift_y": -3
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "TROOR",
+      "scale": 1.25,
+      "shift_y": -2
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "TROOS",
+      "scale": 1.1,
+      "shift_y": -1
+    },
+    {
+      "actor": "BOSSK.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "CPOSS",
+      "scale": 0.71,
+      "shift_y": -3
+    },
+    {
+      "actor": "BOSSK.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "CPOST",
+      "scale": 0.71,
+      "shift_y": -3
+    },
+    {
+      "actor": "GAMGUARD.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "DOGSE",
+      "scale": 1.18
+    },
+    {
+      "actor": "GAMGUARD.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "DOGSF",
+      "scale": 0.66,
+      "shift_y": -1
+    },
+    {
+      "actor": "INTDROID.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "SKULC",
+      "shift_y": -16
+    },
+    {
+      "actor": "INTDROID.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "SKULC",
+      "shift_y": -16
+    },
+    {
+      "actor": "INTDROID.WAX",
+      "state": 1,
+      "frame": 2,
+      "sprite": "SKULD",
+      "shift_y": -16
+    }
+  ]
+}

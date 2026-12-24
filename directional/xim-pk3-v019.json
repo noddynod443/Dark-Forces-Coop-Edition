@@ -1,0 +1,467 @@
+{
+  "schema": 1,
+  "provenance": {
+    "title": "Full Xim PK3 directional artwork for private Alpha v0.1.9",
+    "creator": "Project C conversion mapping. Original and supplemental art credited by Xim's local notices.",
+    "license": "Private local conversion of user-supplied resources. Public artwork permissions unresolved.",
+    "notes": "Existing v0.1.8 cells and palette carry forward. Replacements of native directional frames are limited to visually matching poses."
+  },
+  "entries": [
+    {
+      "actor": "KYLE.WAX",
+      "state": 0,
+      "frame": 0,
+      "sprite": "KTRNA",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 0,
+      "frame": 1,
+      "sprite": "KTRNB",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 0,
+      "frame": 2,
+      "sprite": "KTRNC",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 0,
+      "frame": 3,
+      "sprite": "KTRND",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 0,
+      "frame": 4,
+      "sprite": "KTRNE",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 0,
+      "frame": 5,
+      "sprite": "KTRNF",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 0,
+      "frame": 6,
+      "sprite": "KTRNG",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "KTRNT",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 0,
+      "sprite": "KTRNH",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 1,
+      "sprite": "KTRNI",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 2,
+      "sprite": "KTRNJ",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 3,
+      "sprite": "KTRNK",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 4,
+      "sprite": "KTRNL",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 5,
+      "sprite": "KTRNM",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 6,
+      "sprite": "KTRNN",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 7,
+      "sprite": "KTRNO",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 8,
+      "sprite": "KTRNP",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 9,
+      "sprite": "KTRNQ",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 10,
+      "sprite": "KTRNR",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 3,
+      "frame": 11,
+      "sprite": "KTRNS",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 5,
+      "frame": 0,
+      "sprite": "KTRNA",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 6,
+      "frame": 0,
+      "sprite": "KTRNT",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 12,
+      "frame": 0,
+      "sprite": "KTRNU",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "KYLE.WAX",
+      "state": 12,
+      "frame": 1,
+      "sprite": "KTRNU",
+      "scale": 1.075,
+      "shift_y": 0
+    },
+    {
+      "actor": "COMMANDO.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "COMMF",
+      "scale": 1,
+      "shift_y": -2
+    },
+    {
+      "actor": "COMMANDO.WAX",
+      "state": 6,
+      "frame": 0,
+      "sprite": "COMME",
+      "scale": 1,
+      "shift_y": -2
+    },
+    {
+      "actor": "STORMFIN.WAX",
+      "state": 12,
+      "frame": 0,
+      "sprite": "TRP1J",
+      "scale": 1,
+      "shift_y": 0
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "REEYG",
+      "scale": 1.02,
+      "shift_y": -3
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "REEYJ",
+      "scale": 1.02,
+      "shift_y": -3
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 7,
+      "frame": 0,
+      "sprite": "REEYE",
+      "scale": 1.02,
+      "shift_y": -2
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 7,
+      "frame": 1,
+      "sprite": "REEYF",
+      "scale": 1.02,
+      "shift_y": -2
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 7,
+      "frame": 2,
+      "sprite": "REEYE",
+      "scale": 1.02,
+      "shift_y": -2
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 12,
+      "frame": 0,
+      "sprite": "REEYK",
+      "scale": 1.02,
+      "shift_y": -2
+    },
+    {
+      "actor": "BOSSK.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "TRNDE",
+      "scale": 0.94,
+      "shift_y": -1
+    },
+    {
+      "actor": "BOSSK.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "TRNDF",
+      "scale": 0.94,
+      "shift_y": -1
+    },
+    {
+      "actor": "BOSSK.WAX",
+      "state": 6,
+      "frame": 0,
+      "sprite": "TRNDN",
+      "scale": 0.94,
+      "shift_y": -1
+    },
+    {
+      "actor": "BOSSK.WAX",
+      "state": 6,
+      "frame": 1,
+      "sprite": "TRNDO",
+      "scale": 0.94,
+      "shift_y": -1
+    },
+    {
+      "actor": "BOSSK.WAX",
+      "state": 12,
+      "frame": 0,
+      "sprite": "TRNDG",
+      "scale": 0.94,
+      "shift_y": -1
+    },
+    {
+      "actor": "GAMGUARD.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "GAMGE",
+      "scale": 1.12,
+      "shift_y": 0
+    },
+    {
+      "actor": "GAMGUARD.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "GAMGF",
+      "scale": 1.12,
+      "shift_y": 0
+    },
+    {
+      "actor": "KELL.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "DRGNI",
+      "scale": 0.97,
+      "shift_y": -16
+    },
+    {
+      "actor": "KELL.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "DRGNI",
+      "scale": 0.97,
+      "shift_y": -16
+    },
+    {
+      "actor": "KELL.WAX",
+      "state": 1,
+      "frame": 2,
+      "sprite": "DRGNJ",
+      "scale": 0.97,
+      "shift_y": -16
+    },
+    {
+      "actor": "KELL.WAX",
+      "state": 1,
+      "frame": 3,
+      "sprite": "DRGNI",
+      "scale": 0.97,
+      "shift_y": -16
+    },
+    {
+      "actor": "KELL.WAX",
+      "state": 1,
+      "frame": 4,
+      "sprite": "DRGNI",
+      "scale": 0.97,
+      "shift_y": -16
+    },
+    {
+      "actor": "PROBE.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "PRBDM",
+      "scale": 1,
+      "shift_y": 3
+    },
+    {
+      "actor": "PROBE.WAX",
+      "state": 12,
+      "frame": 0,
+      "sprite": "PRBDT",
+      "scale": 1,
+      "shift_y": 3
+    },
+    {
+      "actor": "REMOTE.WAX",
+      "state": 0,
+      "frame": 0,
+      "sprite": "REMOA",
+      "scale": 1,
+      "shift_y": -83
+    },
+    {
+      "actor": "INTDROID.WAX",
+      "state": 12,
+      "frame": 0,
+      "sprite": "INTRD",
+      "scale": 1,
+      "shift_y": 0
+    },
+    {
+      "actor": "PHASE1.WAX",
+      "state": 12,
+      "frame": 0,
+      "sprite": "PHS1Q",
+      "scale": 1,
+      "shift_y": -11
+    },
+    {
+      "actor": "PHASE1.WAX",
+      "state": 12,
+      "frame": 1,
+      "sprite": "PHS1R",
+      "scale": 1,
+      "shift_y": -11
+    },
+    {
+      "actor": "PHASE2.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "PHS2F",
+      "scale": 1,
+      "shift_y": -3
+    },
+    {
+      "actor": "PHASE2.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "PHS2F",
+      "scale": 1,
+      "shift_y": -3
+    },
+    {
+      "actor": "PHASE2.WAX",
+      "state": 1,
+      "frame": 2,
+      "sprite": "PHS2G",
+      "scale": 1,
+      "shift_y": -3
+    },
+    {
+      "actor": "PHASE3X.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "PHS3K",
+      "scale": 0.97,
+      "shift_y": -4
+    },
+    {
+      "actor": "PHASE3X.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "PHS3O",
+      "scale": 0.97,
+      "shift_y": -4
+    },
+    {
+      "actor": "BOBAFETT.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "FETTE",
+      "scale": 0.925,
+      "shift_y": -1
+    }
+  ]
+}

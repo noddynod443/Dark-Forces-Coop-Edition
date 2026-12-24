@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "provenance": {
+    "title": "Local Xim KEX directional artwork",
+    "creator": "Project C mapping; original artwork credited in the local WAD notices",
+    "license": "Private, user-supplied artwork. The local credits do not grant public redistribution rights",
+    "notes": "Calibrated attack poses for four visually matching native assets. PLAY is the Rebel player art in this edition. KYLE.WAX is intentionally unmapped because no matching artwork was identified."
+  },
+  "entries": [
+    {
+      "actor": "STORMFIN.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "SPOSE",
+      "scale": 1.05,
+      "shift_y": 0
+    },
+    {
+      "actor": "STORMFIN.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "SPOSF",
+      "scale": 1.12,
+      "shift_y": 0
+    },
+    {
+      "actor": "OFFCFIN.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "POSSE",
+      "scale": 1.075,
+      "shift_y": -2
+    },
+    {
+      "actor": "OFFCFIN.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "POSSF",
+      "scale": 1.075,
+      "shift_y": -2
+    },
+    {
+      "actor": "OFFCFIN.WAX",
+      "state": 6,
+      "frame": 0,
+      "sprite": "POSSE",
+      "scale": 1.075,
+      "shift_y": -2
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "TROOR",
+      "scale": 1.19,
+      "shift_y": -1
+    },
+    {
+      "actor": "REEYEES.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "TROOS",
+      "scale": 1.1,
+      "shift_y": -1
+    },
+    {
+      "actor": "INTDROID.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "SKULC",
+      "scale": 1,
+      "shift_y": -16
+    },
+    {
+      "actor": "INTDROID.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "SKULC",
+      "scale": 1,
+      "shift_y": -16
+    },
+    {
+      "actor": "INTDROID.WAX",
+      "state": 1,
+      "frame": 2,
+      "sprite": "SKULD",
+      "scale": 1,
+      "shift_y": -16
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 0,
+      "frame": 0,
+      "sprite": "PLAYA",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 0,
+      "frame": 1,
+      "sprite": "PLAYB",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 0,
+      "frame": 2,
+      "sprite": "PLAYC",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 0,
+      "frame": 3,
+      "sprite": "PLAYD",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "PLAYF",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 3,
+      "frame": 0,
+      "sprite": "PLAYH",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 3,
+      "frame": 1,
+      "sprite": "PLAYI",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 3,
+      "frame": 2,
+      "sprite": "PLAYJ",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 3,
+      "frame": 3,
+      "sprite": "PLAYK",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 3,
+      "frame": 4,
+      "sprite": "PLAYL",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 3,
+      "frame": 5,
+      "sprite": "PLAYM",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 3,
+      "frame": 6,
+      "sprite": "PLAYN",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 5,
+      "frame": 0,
+      "sprite": "PLAYA",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 6,
+      "frame": 0,
+      "sprite": "PLAYE",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 12,
+      "frame": 0,
+      "sprite": "PLAYG",
+      "scale": 1.18,
+      "shift_y": 0
+    },
+    {
+      "actor": "REBEL.WAX",
+      "state": 12,
+      "frame": 1,
+      "sprite": "PLAYG",
+      "scale": 1.18,
+      "shift_y": 0
+    }
+  ]
+}

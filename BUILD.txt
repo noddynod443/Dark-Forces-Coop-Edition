@@ -1,0 +1,22 @@
+Star Wars: Dark Forces — Co-op Edition v0.2.0 Public Beta
+Made by Noddynod443
+Powered by The Force Engine
+
+Engine commit: 6e42f8fcf9951528f45520ff5fa816097f01864c
+Project commit: 834cdd080607f723fd4f925d8839ed7cb109f79c
+
+Build on Windows x64 with Python 3.11 or later and MSYS2 MinGW x64 GCC 13.2.0.
+The release links static libogg 1.3.6, libtheora 1.2.0 and libvorbis 1.3.7.
+Matching MSYS2 source archives and notices are in third-party/remaster-codecs.
+Build or install these packages in a MinGW x64 prefix. Its include and lib
+directories must contain the codec headers and static libraries.
+
+From the extracted corresponding source:
+
+  python -B tools/build_mingw.py --source engine --out build --jobs 6 --remaster-codecs D:\Toolchains\codec-prefix
+
+Use the locally supplied approved game installation to run the compiled engine.
+Keep SDL2.dll and SDL2_image.dll beside the executable. The public runtime ZIP
+supplies the app, editor resources, configuration examples, and launchers.
+See engine/LICENSE for the GPL notice and the included third-party notices.
+

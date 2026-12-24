@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "id": "my-cooperative-map",
+  "name": "My Cooperative Map",
+  "author": "Your name",
+  "description": "Replace with your original mission details and set both spawns inside the Start sector.",
+  "level": "MYCOOP",
+  "modes": [
+    "cooperative"
+  ],
+  "recommended_players": 2,
+  "maximum_players": 2,
+  "extraction": "Extraction",
+  "spawns": [
+    {
+      "team": "shared",
+      "sector": "Start",
+      "x": -4,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "team": "shared",
+      "sector": "Start",
+      "x": 4,
+      "y": 0,
+      "z": 0
+    }
+  ]
+}

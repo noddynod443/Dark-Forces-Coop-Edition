@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "provenance": {
+    "title": "Optional armored guard attack alternate",
+    "creator": "Nmn (original art), Project C (cropping and mapping)",
+    "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://opengameart.org/content/human-guard-for-sprite-based-fps"
+  },
+  "entries": [
+    {
+      "actor": "STORMFIN.WAX",
+      "state": 1,
+      "frame": 0,
+      "sprite": "NMNGA",
+      "scale": 1.05
+    },
+    {
+      "actor": "STORMFIN.WAX",
+      "state": 1,
+      "frame": 1,
+      "sprite": "NMNGB",
+      "scale": 1.05
+    }
+  ]
+}

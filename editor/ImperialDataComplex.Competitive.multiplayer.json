@@ -1,0 +1,240 @@
+{
+  "format": 1,
+  "id": "imperial-data-complex-competitive",
+  "name": "Imperial Data Complex",
+  "author": "Project C",
+  "description": "Structural example for Deathmatch and Team Deathmatch with original arena team spawns.",
+  "level": "COOPDC",
+  "modes": [
+    "deathmatch",
+    "team-deathmatch"
+  ],
+  "recommended_players": 8,
+  "maximum_players": 32,
+  "spawns": [
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -148,
+      "y": 0,
+      "z": -21
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -148,
+      "y": 0,
+      "z": -7
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -148,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -148,
+      "y": 0,
+      "z": 21
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -139,
+      "y": 0,
+      "z": -21
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -139,
+      "y": 0,
+      "z": -7
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -139,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -139,
+      "y": 0,
+      "z": 21
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -130,
+      "y": 0,
+      "z": -21
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -130,
+      "y": 0,
+      "z": -7
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -130,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -130,
+      "y": 0,
+      "z": 21
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -121,
+      "y": 0,
+      "z": -21
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -121,
+      "y": 0,
+      "z": -7
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -121,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "sector": "Rebel_Base",
+      "team": "rebel",
+      "x": -121,
+      "y": 0,
+      "z": 21
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 121,
+      "y": 0,
+      "z": -21
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 121,
+      "y": 0,
+      "z": -7
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 121,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 121,
+      "y": 0,
+      "z": 21
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 130,
+      "y": 0,
+      "z": -21
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 130,
+      "y": 0,
+      "z": -7
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 130,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 130,
+      "y": 0,
+      "z": 21
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 139,
+      "y": 0,
+      "z": -21
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 139,
+      "y": 0,
+      "z": -7
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 139,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 139,
+      "y": 0,
+      "z": 21
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 148,
+      "y": 0,
+      "z": -21
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 148,
+      "y": 0,
+      "z": -7
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 148,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "sector": "Imperial_Base",
+      "team": "imperial",
+      "x": 148,
+      "y": 0,
+      "z": 21
+    }
+  ]
+}
